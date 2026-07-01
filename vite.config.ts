@@ -5,6 +5,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    base: '/https://github.com/bnkunzi/poster-thing.git/',
     plugins: [react(), tailwindcss()],
     resolve: {
       alias: {
