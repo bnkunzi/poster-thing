@@ -156,7 +156,7 @@ curl -X POST http://localhost:3001/api/complaints \
 
 ## Contact / Maintainers
 
-- Project author: (user workspace)
+- Project author: (ODeL)
 
 ## License
 
